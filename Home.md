@@ -8,6 +8,8 @@ This is the container for several related inquiries.
 
 * Dean of the College of Business
 
+* [[Peter Collins]]
+
 * [[Peer review network]] with media 
 
 
